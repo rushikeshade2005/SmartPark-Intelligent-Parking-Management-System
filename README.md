@@ -138,7 +138,7 @@ Backend automated testing should be configured and executed before claiming auto
 
 ## 👨‍💻 Developer
 
-**Rushikesh Patil**
+**Rushikesh Ade**
 
 B.Tech – Artificial Intelligence and Data Science
 
